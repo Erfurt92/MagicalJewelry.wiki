@@ -15,6 +15,6 @@ or
         }
       ]`
 
-Which one you use depends on what you want to do. `magicaljewelry:set_jewel_nbt_boss` do only generate Epic and Legendary rarity, and are used for boss mobs, where as `magicaljewelry:set_jewel_nbt` generate all rarities, unless configs have been changed, and are the commonly used function of the two.
+Which one you use depends on what you want to do. Unless configs have been changed, `magicaljewelry:set_jewel_nbt_boss` will only generate Epic and Legendary rarity, where as `magicaljewelry:set_jewel_nbt` will generate all rarities.
 
-For examples, check the generated/resources/data/magicaljewelry 
+For examples, check the generated/resources/data/magicaljewelry
