@@ -13,3 +13,11 @@ As the name implies these effects can only be on Legendary jewels.
 * Fire Resistance
 * Water Breathing
 * Night Vision
+
+# Attributes
+These are the different attributes that can be present on jewels of Epic or Legendary rarity.
+* Extra Armor Toughness
+* Extra Armor
+* Extra Attack Damage
+* Extra Max Health
+* Extra Knockback Resistance
