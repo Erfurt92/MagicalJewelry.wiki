@@ -1,5 +1,5 @@
 # Normal Effects
-All of these effects can be on any jewel. They will always be level 1, and the amount of effects on a jewel, changes based on two factors. The first factor is the rarity of the jewel, more information about rarity can be found on the Rarity page. Second factor is config based, for more information about config options can be found on the Config Options page.
+All of these effects can be on any jewel. They will always be level 1, and the amount of effects on a jewel, changes based on two factors. The first factor is the rarity of the jewel, more information about rarity can be found on the Rarity and Upgrading page. Second factor is config based, for more information about config options can be found on the Config Options page.
 * Speed
 * Haste
 * Strength
